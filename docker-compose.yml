@@ -1,0 +1,8 @@
+services:
+  ml:
+    build: .
+    volumes:
+      - .:/app
+    environment:
+      RANDOM_SEED: "42"
+      PYTHONPATH: /app
